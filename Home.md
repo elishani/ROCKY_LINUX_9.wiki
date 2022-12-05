@@ -6,4 +6,8 @@ dnf install xrdp <br>
 
 
 ## # Install KVM
+dnf makecache ,br>
+dnf update -y <br>
+reboot <br>
+dnf install -y qemu-kvm qemu-img libvirt virt-install <br>
 https://www.centlinux.com/2022/08/setup-kvm-virtualization-host-on-rocky-linux-9.html
