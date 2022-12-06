@@ -3,7 +3,9 @@
 ## # Install xrdp
 dnf install epel-release <br>
 dnf install xrdp <br>
-
+systemctl --now enable xrdp
+firewalld-cmd --add-port=3389/tcp
+firewalld-cmd --runtime-to-permanent
 
 ## # Install KVM
 dnf makecache ,br>
