@@ -14,6 +14,6 @@ dnf update -y <br>
 reboot <br>
 dnf install -y qemu-kvm qemu-img libvirt virt-install <br>
 
-https://www.centlinux.com/2022/08/setup-kvm-virtualization-host-on-rocky-linux-9.html
-https://computingforgeeks.com/install-use-kvm-virtualization-on-rocky/
-https://www.server-world.info/en/note?os=Rocky_Linux_8&p=kvm&f=1
+https://www.centlinux.com/2022/08/setup-kvm-virtualization-host-on-rocky-linux-9.html <br>
+https://computingforgeeks.com/install-use-kvm-virtualization-on-rocky/ <br>
+https://www.server-world.info/en/note?os=Rocky_Linux_8&p=kvm&f=1 <br>
