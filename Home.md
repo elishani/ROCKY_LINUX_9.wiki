@@ -27,14 +27,3 @@ for HOSTNAME in ${HOSTS} ; do
     )'
 done
 
----<br>
-  - name: "Playing with Ansible and Git"<br>
-    hosts: all<br>
-    become: yes<br>
-    tasks:<br>
-
-    - name: "just execute a ls -lrt command"<br>
-      shell: "ls -lrt"<br>
-      register: "output"<br>
-
-    - debug: var=output.stdout_lines<br>
