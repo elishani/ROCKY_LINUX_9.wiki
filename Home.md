@@ -27,3 +27,8 @@ for HOSTNAME in ${HOSTS} ; do
     )'
 done
 
+sleep 3m
+
+cat <<-'EOF'
+                        You're using '$lsb_dist' version '$dist_version'.
+                        EOF
