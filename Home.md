@@ -29,6 +29,6 @@ done
 
 sleep 3m
 
-cat <<-'EOF'
-                        You're using '$lsb_dist' version '$dist_version'.
-                        EOF
+cat <<-'EOF'<br
+                        You're using '$lsb_dist' version '$dist_version'.<br>
+                        EOF<br>
