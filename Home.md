@@ -19,7 +19,7 @@ https://computingforgeeks.com/install-use-kvm-virtualization-on-rocky/ <br>
 https://www.server-world.info/en/note?os=Rocky_Linux_8&p=kvm&f=1 <br>
 
 
-SSH
+### SSH
 for HOSTNAME in ${HOSTS} ; do 
     sshpass -p password ssh -t -t ${USERNAME}@${HOSTNAME} '(
         pwd
@@ -27,8 +27,3 @@ for HOSTNAME in ${HOSTS} ; do
     )'
 done
 
-sleep 3m
-
-cat <<-'EOF'<br>
-                        You're using '$lsb_dist' version '$dist_version'.<br>
-                        EOF<br>
