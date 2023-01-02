@@ -43,14 +43,14 @@ pipeline {
 }
 
 
-pipeline { <br>
-    agent any <br>
-    stages { <br>
-        stage('Hello') { <br>
-            steps { <br>
-                echo "Hello world" <br>
-                    } <br>
-            } <br>
+pipeline {
+    agent any
+    stages {
+        stage('Hello') {
+            steps {
+                echo "Hello world"
+                    }
+            }
         }
     post{
         always{
