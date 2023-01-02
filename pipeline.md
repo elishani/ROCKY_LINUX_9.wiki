@@ -57,3 +57,22 @@ pipeline {
         }
     }
 }
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Hello') {
+            steps {
+                sh '''
+                echo 'Hello World' > kuku
+                '''
+            }
+        }
+        stage('Archive Artifacts') {
+            steps {
+                archiveArtifacts artifacts: "kuku"
+            }
+        }
+    }
+}
