@@ -43,23 +43,6 @@ pipeline {
 
 pipeline {
     agent any
-    stages {
-        stage('Hello') {
-            steps {
-                echo "Hello world"
-                    }
-            }
-        }
-    post{
-        always{
-            slackSend color: "good", message: "Message from Jenkins Pipeline"
-            //slackSend channel: '#Jenkins-build', color: 'good', message: "Destroy Applied ${env.JOB_NAME}"
-        }
-    }
-}
-
-pipeline {
-    agent any
 
     stages {
         stage('Hello') {
