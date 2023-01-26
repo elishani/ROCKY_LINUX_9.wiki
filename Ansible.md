@@ -1,5 +1,5 @@
 --- <br>
-- name: Check Disk Space Usage on partition '/' <br>
+\- name: Check Disk Space Usage on partition '/' <br>
   hosts: ALL_group <br>
   gather_facts: no <br>
   vars: <br>
